@@ -23,7 +23,7 @@ world/scripts/
 флаги в теме: http://minetweaker3.powerofbytes.com/forum/viewtopic.php?f=8&t=532
 
 #### лог
-/minecraft/minetweaker.log
+/minecraft/minetweaker.log 
 дебаг?
 
 #### команды
