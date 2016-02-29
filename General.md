@@ -1,4 +1,4 @@
-#### Репозиторий и апи
+#### Репозиторий и API
 https://github.com/stanhebben/MineTweaker3
 
 #### Аддоны
