@@ -1,1 +1,1 @@
-Welcome to the MineTweaker-3-Wiki!
+Welcome to the MineTweaker3 Russian Wiki!
