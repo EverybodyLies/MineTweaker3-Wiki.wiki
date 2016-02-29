@@ -1,3 +1,27 @@
-- IData
-- IFormattedText
-- etc.
+- minetweaker.block.IBlockDefinition
+- minetweaker.entity.IEntityXp
+- minetweaker.resource.IResourceFile
+- minetweaker.block.IBlock
+- minetweaker.world.IBlockGroup
+- minetweaker.recipes.ICraftingInfo
+- minetweaker.recipes.IFurnaceManager
+- minetweaker.world.IDimension
+- minetweaker.entity.IEntityDefinition
+- minetweaker.mods.ILoadedMods
+- vanilla.ISeedRegistry
+- vanilla.IVanilla
+- minetweaker.chat.IChatMessage
+- minetweaker.formatting.IFormattedText
+- minetweaker.item.IItemCondition
+- minetweaker.oredict.IOreDict
+- minetweaker.util.Position3f
+- 
+
+##### Events
+- minetweaker.event.PlayerRespawnEvent
+- minetweaker.event.PlayerPickupItemEvent
+- minetweaker.event.PlayerLoggedInEvent
+- minetweaker.event.PlayerLoggedOutEvent
+- minetweaker.event.PlayerCraftingEvent
+- minetweaker.event.PlayerDeathDropsEvent
+- 
