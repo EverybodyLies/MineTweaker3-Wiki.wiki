@@ -15,7 +15,6 @@
 - minetweaker.item.IItemCondition
 - minetweaker.oredict.IOreDict
 - minetweaker.util.Position3f
-- 
 
 ##### Events
 - minetweaker.event.PlayerRespawnEvent
@@ -24,4 +23,3 @@
 - minetweaker.event.PlayerLoggedOutEvent
 - minetweaker.event.PlayerCraftingEvent
 - minetweaker.event.PlayerDeathDropsEvent
-- 
