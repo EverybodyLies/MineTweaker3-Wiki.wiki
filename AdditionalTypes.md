@@ -15,6 +15,12 @@
 - minetweaker.item.IItemCondition
 - minetweaker.oredict.IOreDict
 - minetweaker.util.Position3f
+- minetweaker.oredict.IOreDictEntry
+- minetweaker.server.IServer
+- minetweaker.item.IItemTransformer
+- minetweaker.player.IPlayer
+- minetweaker.block.IBlockPattern
+- minetweaker.game.IGame
 
 ##### Events
 - minetweaker.event.PlayerRespawnEvent
@@ -23,3 +29,15 @@
 - minetweaker.event.PlayerLoggedOutEvent
 - minetweaker.event.PlayerCraftingEvent
 - minetweaker.event.PlayerDeathDropsEvent
+- minetweaker.event.PlayerAttackEntityEvent
+- minetweaker.event.PlayerChangedDimensionEvent
+- minetweaker.event.PlayerInteractEntityEvent
+- minetweaker.event.PlayerOpenContainerEvent
+- minetweaker.event.PlayerPickupEvent
+- minetweaker.event.PlayerPickupXpEvent
+- minetweaker.event.PlayerUseItemStartEvent
+- minetweaker.event.PlayerUseItemTickEvent
+- minetweaker.event.PlayerUseHoeEvent
+- minetweaker.event.PlayerSleepInBedEvent
+- minetweaker.event.PlayerBonemealEvent
+- minetweaker.event.PlayerFillBucketEvent
