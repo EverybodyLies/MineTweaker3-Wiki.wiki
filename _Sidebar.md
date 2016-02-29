@@ -4,6 +4,6 @@
 - [[Data Types|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/DataTypes]]
   + [[Items|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Items]]
   + [[Basic Types|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/BasicTypes]]
-  + [[Additional types|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/AdditionalTypes]]
+  + [[Свалочка|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/AdditionalTypes]]
 - [[Loops|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Loops]]
 - [[Functions|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Functions]]
