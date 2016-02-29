@@ -21,6 +21,18 @@
 - minetweaker.player.IPlayer
 - minetweaker.block.IBlockPattern
 - minetweaker.game.IGame
+- minetweaker.entity.IEntity
+- minetweaker.liquid.ILiquidStack
+- minetweaker.item.IItemDefinition
+- minetweaker.liquid.ILiquidDefinition
+- minetweaker.recipes.ICraftingInventory
+- minetweaker.item.WeightedItemStack
+- minetweaker.item.WeightedItemStack
+- vanilla.LootEntry
+- minetweaker.recipes.IRecipeManager
+- minetweaker.item.IIngredient
+- minetweaker.item.IItemStack
+- minetweaker.data.IData
 
 ##### Events
 - minetweaker.event.PlayerRespawnEvent
@@ -41,3 +53,4 @@
 - minetweaker.event.PlayerSleepInBedEvent
 - minetweaker.event.PlayerBonemealEvent
 - minetweaker.event.PlayerFillBucketEvent
+- minetweaker.event.PlayerInteractEvent
