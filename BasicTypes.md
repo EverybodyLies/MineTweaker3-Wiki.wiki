@@ -1,15 +1,13 @@
 - Bool
 - Byte
-- ByteArray
+- Byte Array
 - Double
 - Float
 - Int
-- IntArray
+- Int Array
 - List
 - Long
 - Map
 - Short
 - String
-- IData
-- IDataConverter
-- IllegalDataException
+- IData (minetweaker.data.IData)
