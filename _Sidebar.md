@@ -1,2 +1,2 @@
-+ [[Форматирование|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Formatting]]
-+ [[Типы данных|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/DataTypes]]
++ [[Formatting|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Formatting]]
++ [[Data Types|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/DataTypes]]
