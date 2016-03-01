@@ -2,11 +2,11 @@
 https://github.com/stanhebben/MineTweaker3
 
 #### Аддоны
-ModTweaker
-ContentTweaker
-BiomesTweaker
-MT Recipe Maker
-MTUtils
+ModTweaker  
+ContentTweaker  
+BiomesTweaker  
+MT Recipe Maker  
+MTUtils  
 
 #### Папка скриптов + видимость скриптов в корневой директории
 видны только в корневой директории
@@ -15,15 +15,15 @@ world/scripts/
 
 
 #### порядок загрузки скриптов
-алфавитный порядок загрузки
+алфавитный порядок загрузки  
 потестить одновременный порядок загрузки между minecraft/scripts и world/scripts
 
-- имя и кодировка файла. флаги jvm для кодировки
-разрешено блабла. формат файлов - .zs
+#### имя и кодировка файла. флаги jvm для кодировки  
+разрешено блабла. формат файлов - .zs  
 флаги в теме: http://minetweaker3.powerofbytes.com/forum/viewtopic.php?f=8&t=532
 
 #### лог
-/minecraft/minetweaker.log 
+/minecraft/minetweaker.log  
 дебаг?
 
 #### команды
