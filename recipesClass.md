@@ -1,5 +1,23 @@
 `minetweaker.recipes.IRecipeManager`
 
+Удаление рецептов:  
+`recipes.remove(IIngredient output);` return `int`  
+`recipes.removeShaped(IIngredient output, @Optional IIngredient[][] ingredients);` return `int`  
+`recipes.removeShapeless(IIngredient output, @Optional IIngredient[] ingredients, @Optional boolean wildcard);` return `int`  
+  
+Добавление рецептов:  
+`recipes.addShaped(IItemStack output, IIngredient[][] ingredients, @Optional IRecipeFunction function);`  
+`recipes.addShapedMirrored(IItemStack output, IIngredient[][] ingredients, @Optional IRecipeFunction function);`  
+`recipes.addShapeless(IItemStack output, IIngredient[] ingredients, @Optional IRecipeFunction function);`  
+  
+Получение рецептов:  
+`recipes.all` return `List<ICraftingRecipe>`  
+`recipes.getRecipesFor(IIngredient ingredient);` return `List<ICraftingRecipe>`  
+
+Возможен крафт с использованием ингредиентов:  
+`recipes.craft();` return `IItemStack`  
+  
+
 
 	/**
 	 * Returns all crafting recipes.
