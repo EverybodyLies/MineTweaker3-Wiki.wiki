@@ -2,7 +2,7 @@
 - [[General|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/General]]
   - Files
   - Syntax (Formatting)
-- Recipes
+- [[Recipes|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes]]
 - Furnace Smelting
 - Ore Dictionary
 - Working with NBT
