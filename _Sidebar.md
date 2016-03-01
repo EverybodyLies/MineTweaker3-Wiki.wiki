@@ -8,6 +8,7 @@
 - Working with NBT
 - Game
 - Events (?)
+- Text Formatting
 - Names and Localization
 - Vanilla Loot
 
