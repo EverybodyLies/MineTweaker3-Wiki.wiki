@@ -1,6 +1,6 @@
 - комментарии + их кривизна
 - переменные\константы
-- уже объявленные классы (см. `minetweaker/MineTweakerAPI.java`, min/max/print в `minetweaker/runtime/GlobalRegistry.java`)
+- глобальные классы (см. `minetweaker/MineTweakerAPI.java`, min/max/print в `minetweaker/runtime/GlobalRegistry.java`)
 - операторы?
 - массивы
 - циклы
