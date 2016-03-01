@@ -1,4 +1,4 @@
-import minetweaker.recipes.IRecipeManager
+`minetweaker.recipes.IRecipeManager`
 
 
 	/**
