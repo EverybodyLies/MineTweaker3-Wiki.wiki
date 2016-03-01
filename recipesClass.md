@@ -2,7 +2,8 @@
 
 Удаление рецептов:  
 `recipes.remove(IIngredient output);` return `int`  
-`recipes.removeShaped(IIngredient output, @Optional IIngredient[][] ingredients);` return `int`  
+`recipes.removeShaped(IIngredient output,  
+                      @Optional IIngredient[][] ingredients);` return `int`  
 `recipes.removeShapeless(IIngredient output, @Optional IIngredient[] ingredients, @Optional boolean wildcard);` return `int`  
   
 Добавление рецептов:  
