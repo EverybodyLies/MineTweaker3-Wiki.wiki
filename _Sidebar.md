@@ -1,7 +1,7 @@
 ###### Articles
 - [[General|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/General]]
   - Files
-  - Formatting
+  - Syntax (Formatting)
 - Recipes
 - Smelting
 - Ore Dictionary
