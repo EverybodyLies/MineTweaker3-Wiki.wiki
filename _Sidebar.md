@@ -3,6 +3,7 @@
 - Recipes
 - Smelting
 - NBT
+- Names and Localization
 - Loot
 
 ###### Documentation
