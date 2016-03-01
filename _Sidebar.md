@@ -6,6 +6,8 @@
 - Furnace Smelting
 - Ore Dictionary
 - Working with NBT
+- Game
+- Events (?)
 - Names and Localization
 - Vanilla Loot
 
