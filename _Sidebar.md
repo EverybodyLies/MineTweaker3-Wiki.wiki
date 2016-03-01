@@ -1,7 +1,8 @@
 ###### Articles
 - [[General|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/General]]
   - Files
-  - Syntax (Formatting)
+  - Commands
+- Syntax
 - [[Recipes|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes]]
 - Furnace Smelting
 - Ore Dictionary
