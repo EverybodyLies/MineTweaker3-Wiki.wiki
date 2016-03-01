@@ -1,6 +1,7 @@
 - [[General|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/General]]
 - [[Formatting|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Formatting]]
-  + [[Recipes|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes]]
+  + [[recipes|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/RecipesClass]]
+  + [[furnace|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/FurnaceClass]]
 - [[Data Types|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/DataTypes]]
   + [[Items|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Items]]
   + [[Basic Types|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/BasicTypes]]
