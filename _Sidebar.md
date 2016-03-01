@@ -1,5 +1,6 @@
 - [[General|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/General]]
 - [[Formatting|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Formatting]]
+- [[Predefined classes|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/GlobalClasses]]
   + [[recipes|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/recipesClass]]
   + [[furnace|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/furnaceClass]]
   + [[format|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/formatClass]]
