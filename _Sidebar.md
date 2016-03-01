@@ -3,7 +3,7 @@
   - Files
   - Syntax (Formatting)
 - Recipes
-- Smelting
+- Furnace Smelting
 - Ore Dictionary
 - Working with NBT
 - Names and Localization
