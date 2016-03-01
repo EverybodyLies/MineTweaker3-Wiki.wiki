@@ -3,6 +3,7 @@
 - [[Predefined Stuff|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/GlobalClasses]]
   + [[recipes|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/recipesClass]]
   + [[furnace|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/furnaceClass]]
+  + [[game|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/gameClass]]
   + [[format|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/formatClass]]
 - [[Data Types|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/DataTypes]]
   + [[Items|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Items]]
