@@ -1,6 +1,6 @@
 - комментарии + их кривизна
 - переменные\константы
-- уже объявленные классы (см. `minetweaker/MineTweakerAPI.java`)
+- уже объявленные классы (см. `minetweaker/MineTweakerAPI.java`, `minetweaker/runtime/GlobalRegistry.java`)
 - операторы?
 - массивы
 - циклы
