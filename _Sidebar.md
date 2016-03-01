@@ -2,6 +2,7 @@
 - [[General|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/General]]
 - Recipes
 - Smelting
+- Ore Dictionary
 - NBT
 - Names and Localization
 - Loot
