@@ -1,1 +1,1 @@
-Welcome to the MineTweaker3 Wiki!
+Welcome to the MineTweaker3 wiki!
