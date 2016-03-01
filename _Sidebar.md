@@ -11,9 +11,12 @@
 
 ###### Documentation
 + [[Formatting|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Formatting]]
+  - Basic types
+  - Basic functions
   - [[Loops|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Loops]]
   - [[Functions|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Functions]]
-+ [[Static classes|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/GlobalClasses]]
+  - Arrays and Lists
++ [[Classes|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/ClassesList]]
   - [[recipes|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/recipesClass]]
   - [[furnace|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/furnaceClass]]
   - [[game|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/gameClass]]
