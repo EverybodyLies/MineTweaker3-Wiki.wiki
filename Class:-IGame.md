@@ -1,8 +1,22 @@
 `minetweaker.game.IGame`  
   
 Game interface. Used to obtain general game information.
+
+##**.items**  
+> `return List<IItemDefinition>`
   
-`game.items` return `List<IItemDefinition>`  
+Retrieves the item definitions in this game.  
+Return game items.  
+  
+  
+##**.blocks**  
+> `return List<IBlockDefinition>`
+  
+Retrieves the blocks definitions in this game.  
+Return block definitions.  
+
+
+
 `game.blocks` return `List<IBlockDefinition>`  
 `game.liquids` return `List<ILiquidDefinition>`  
 `game.entities` return `List<IEntityDefinition>`  
