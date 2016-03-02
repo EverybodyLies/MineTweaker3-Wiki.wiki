@@ -2,7 +2,7 @@
   
 Game interface. Used to obtain general game information.
 
-___
+# Properties
 
 ###**.items**  
 > `List<IItemDefinition>`  
@@ -10,7 +10,7 @@ ___
   
 Retrieves the item definitions in this game.  
   
-___
+
   
 ###**.blocks**  
 > `List<IBlockDefinition>`  
@@ -18,8 +18,6 @@ ___
   
 Retrieves the blocks definitions in this game.  
   
-
-___
 
 
 ###**.liquids**  
