@@ -2,7 +2,7 @@
   
 Game interface. Used to obtain general game information.
 
-# Properties
+## Properties
 
 ####**.items**  
 > `List<IItemDefinition>`  
