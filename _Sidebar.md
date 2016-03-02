@@ -10,7 +10,12 @@
   - [[Recipe Functions|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes: Functions]]
   - [[Working with NBT|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes: Working with NBT]]
 + [[Furnace (Smelting)|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Smelting]]
-+ Game
++ [[Game|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Game]]
+  - Blocks
+  - Items
+  - Liquids
+  - Entities
+  - Biomes
 + Events (?)
 + Text Formatting
 + Names and Localization
