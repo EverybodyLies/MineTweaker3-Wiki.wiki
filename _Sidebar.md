@@ -4,6 +4,7 @@
   - Commands
 - Syntax
 - [[Recipes|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes]]
+  - Basic
   - Ore Dictionary
   - Item Conditions
   - Recipe Functions
