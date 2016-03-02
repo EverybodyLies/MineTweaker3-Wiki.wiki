@@ -18,7 +18,7 @@
 ###### Documentation
 + [[ZenScript|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Formatting]]
   - Standart types
-  - Standart functions
+  - Included functions
   - [[Loops|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Loops]]
   - [[Functions|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Functions]]
   - Arrays and Lists
