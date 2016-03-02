@@ -43,33 +43,33 @@ Retrieves the biomes in this game.
 
 ####.setLocalization(String key, String value);
 > `void`  
-> @param key localization key  
-> @param value localization value
+> @param *key* localization key  
+> @param *value* localization value
   
 Sets a localization value.  
 
 
 ####.setLocalization(String lang, String key, String value);
 > `void`  
-> @param lang language  
-> @param key localization key  
-> @param value localization value
+> @param **lang** language  
+> @param **key** localization key  
+> @param **value** localization value
   
 Sets a localization value.  
   
 
 ####.localize(String key);
 > `String`  
-> @param key localization key  
+> @param **key** localization key  
 > @return localized value
   
 Gets a localized string.  
 
 
-####.localize(String key);
+####.localize(String key, String lang);
 > `String`  
-> @param key localization key  
-> @param lang localization key  
+> @param key *localization key*  
+> @param lang *language*  
 > @return localized value 
   
 Gets a localized string.  
