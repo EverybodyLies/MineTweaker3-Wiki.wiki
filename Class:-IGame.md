@@ -5,8 +5,8 @@ Game interface. Used to obtain general game information.
 `game.items` return `List<IItemDefinition>`  
 `game.blocks` return `List<IBlockDefinition>`  
 `game.liquids` return `List<ILiquidDefinition>`  
-`game.biomes` return  `List<IBiome>`  
 `game.entities` return `List<IEntityDefinition>`  
+`game.biomes` return  `List<IBiome>`  
   
 `game.setLocalization(String key, String value);`  
 `game.setLocalization(String lang, String key, String value);`  
