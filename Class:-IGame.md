@@ -38,7 +38,15 @@ Retrieves the entities in this game.
   
 Retrieves the biomes in this game.  
 
-___
+
+## Methods
+
+####**.setLocalization(String key, String value);**  
+> `void`  
+> @param key localization key
+> @param value localization value
+  
+Retrieves the item definitions in this game.  
 
 `game.setLocalization(String key, String value);`  
 `game.setLocalization(String lang, String key, String value);`  
