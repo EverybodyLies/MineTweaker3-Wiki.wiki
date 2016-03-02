@@ -6,6 +6,7 @@
 - [[Recipes|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes]]
   - Ore Dictionary
   - Item Conditions
+  - Recipe Functions
   - Working with NBT
 - Furnace Smelting
 - Game
