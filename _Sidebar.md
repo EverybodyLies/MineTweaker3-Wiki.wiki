@@ -1,20 +1,20 @@
 ###### Articles
-- [[General|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/General]]
++ [[General|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/General]]
   - [[Files|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/General: Files]]
   - [[Commands|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/General: Commands]]
-- Syntax
-- [[Recipes|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes]]
++ [[Syntax|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Syntax]]
++ [[Recipes|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes]]
   - [[Basic|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes: Basic]]
   - [[Ore Dictionary|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes: Ore Dictionary]]
   - [[Item Conditions|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes: Item Conditions]]
   - [[Recipe Functions|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes: Functions]]
   - [[Working with NBT|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes: Working with NBT]]
-- Furnace Smelting
-- Game
-- Events (?)
-- Text Formatting
-- Names and Localization
-- Vanilla Loot
++ [[Furnace (Smelting)|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Furnace (Smelting)]]
++ Game
++ Events (?)
++ Text Formatting
++ Names and Localization
++ Vanilla Loot
 
 ###### Documentation
 + [[ZenScript|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Formatting]]
