@@ -30,7 +30,7 @@ Retrieves the entities in this game.
 Return game entities.  
   
   
-##**.entities**  
+##**.biomes**  
 > `return List<IBiome>`
   
 Retrieves the biomes in this game.  
