@@ -2,7 +2,7 @@
   
 Game interface. Used to obtain general game information.
 
-***
+___
 
 ###**.items**  
 > return `List<IItemDefinition>`
@@ -10,7 +10,7 @@ Game interface. Used to obtain general game information.
 Retrieves the item definitions in this game.  
 Return game items.  
   
-`-------------------------------------------------`
+___
   
 ###**.blocks**  
 > return `List<IBlockDefinition>`
@@ -18,7 +18,7 @@ Return game items.
 Retrieves the blocks definitions in this game.  
 Return block definitions.  
 
-***
+___
 
 
 ###**.liquids**  
@@ -27,8 +27,7 @@ Return block definitions.
 Retrieves the liquids in this game.  
 Return game liquids.  
 
-***
-
+___
 
 ###**.entities**  
 > return `List<IEntityDefinition>`
@@ -36,7 +35,7 @@ Return game liquids.
 Retrieves the entities in this game.  
 Return game entities.  
 
-***
+___
 
 
 ###**.biomes**  
@@ -45,11 +44,8 @@ Return game entities.
 Retrieves the biomes in this game.  
 Return game biomes.  
 
-***
+___
 
-
-
-  
 `game.setLocalization(String key, String value);`  
 `game.setLocalization(String lang, String key, String value);`  
 `game.localize(String key);` return `String`  
