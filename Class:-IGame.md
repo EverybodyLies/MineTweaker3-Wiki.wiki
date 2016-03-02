@@ -4,40 +4,35 @@ Game interface. Used to obtain general game information.
 
 # Properties
 
-###**.items**  
+####**.items**  
 > `List<IItemDefinition>`  
 > @return game items
   
 Retrieves the item definitions in this game.  
-  
 
-  
-###**.blocks**  
+
+####**.blocks**  
 > `List<IBlockDefinition>`  
 > @return block definitions
   
 Retrieves the blocks definitions in this game.  
-  
 
 
-###**.liquids**  
+####**.liquids**  
 > `List<ILiquidDefinition>`  
 > @return game liquids
   
 Retrieves the liquids in this game.  
 
-___
 
-###**.entities**  
+####**.entities**  
 > `List<IEntityDefinition>`  
 > @return game entities
   
 Retrieves the entities in this game.  
 
-___
 
-
-###**.biomes**  
+####**.biomes**  
 > `List<IBiome>`  
 > @return game biomes
   
