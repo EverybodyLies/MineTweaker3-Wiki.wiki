@@ -31,13 +31,6 @@ Return game entities.
   
   
 ##**.entities**  
-> `return List<IEntityDefinition>`
-  
-Retrieves the entities in this game.  
-Return game entities.  
-  
-  
-##**.entities**  
 > `return List<IBiome>`
   
 Retrieves the biomes in this game.  
