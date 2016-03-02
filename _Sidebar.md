@@ -9,7 +9,7 @@
   - [[Item Conditions|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes: Item Conditions]]
   - [[Recipe Functions|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes: Functions]]
   - [[Working with NBT|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes: Working with NBT]]
-+ [[Furnace (Smelting)|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Furnace (Smelting)]]
++ [[Furnace (Smelting)|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Smelting]]
 + Game
 + Events (?)
 + Text Formatting
