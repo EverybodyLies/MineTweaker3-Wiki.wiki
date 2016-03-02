@@ -21,8 +21,8 @@
   - [[Operators|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Operators]]
   - ~Standart types
   - ~Included functions
-  - Conditions (If)
-  - [[Loops (For Each)|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Loops]]
+  - Conditions (if)
+  - [[Loops (for-each)|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Loops]]
   - [[Functions|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Functions]]
   - Arrays and Lists
 + [[Classes|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/ClassesList]]
