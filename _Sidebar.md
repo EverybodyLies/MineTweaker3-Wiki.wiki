@@ -5,10 +5,10 @@
 - Syntax
 - [[Recipes|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes]]
   - Basic
-  - Ore Dictionary[[Recipes|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes: Ore Dictionary]]
-  - Item Conditions[[Recipes|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes: Item Conditions]]
-  - Recipe Functions[[Recipes|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes: Functions]]
-  - Working with NBT[[Recipes|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes: Working with NBT]]
+  - Ore Dictionary[[Recipes|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes - Ore Dictionary]]
+  - Item Conditions[[Recipes|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes - Item Conditions]]
+  - Recipe Functions[[Recipes|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes - Functions]]
+  - Working with NBT[[Recipes|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes - Working with NBT]]
 - Furnace Smelting
 - Game
 - Events (?)
