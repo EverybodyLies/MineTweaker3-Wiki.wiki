@@ -60,23 +60,21 @@ Sets a localization value.
 
 ####.localize(String key);
 > `String`  
-> @param key localization key
-> @return localized value 
+> @param key localization key  
+> @return localized value
   
 Gets a localized string.  
 
 
 ####.localize(String key);
 > `String`  
-> @param key localization key
-> @param lang localization key
+> @param key localization key  
+> @param lang localization key  
 > @return localized value 
   
 Gets a localized string.  
 
+___
 
-`game.localize(String key);` return `String`  
-`game.localize(String key, String lang);` return `String`  
-  
 `game.lock();`  
 `game.isLocked();` return `boolean`  
