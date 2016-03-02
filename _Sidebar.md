@@ -4,9 +4,10 @@
   - Commands
 - Syntax
 - [[Recipes|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes]]
+  - Ore Dictionary
+  - Item Conditions
+  - Working with NBT
 - Furnace Smelting
-- Ore Dictionary
-- Working with NBT
 - Game
 - Events (?)
 - Text Formatting
