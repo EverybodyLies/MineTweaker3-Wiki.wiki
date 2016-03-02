@@ -5,44 +5,45 @@ Game interface. Used to obtain general game information.
 ___
 
 ###**.items**  
-> return `List<IItemDefinition>`
+> `List<IItemDefinition>`  
+> @return game items
   
 Retrieves the item definitions in this game.  
-Return game items.  
   
 ___
   
 ###**.blocks**  
-> return `List<IBlockDefinition>`
+> `List<IBlockDefinition>`  
+> @return block definitions
   
 Retrieves the blocks definitions in this game.  
-Return block definitions.  
+  
 
 ___
 
 
 ###**.liquids**  
-> return `List<ILiquidDefinition>`
+> `List<ILiquidDefinition>`  
+> @return game liquids
   
 Retrieves the liquids in this game.  
-Return game liquids.  
 
 ___
 
 ###**.entities**  
-> return `List<IEntityDefinition>`
+> `List<IEntityDefinition>`  
+> @return game entities
   
 Retrieves the entities in this game.  
-Return game entities.  
 
 ___
 
 
 ###**.biomes**  
-> return `List<IBiome>`
+> `List<IBiome>`  
+> @return game biomes
   
 Retrieves the biomes in this game.  
-Return game biomes.  
 
 ___
 
