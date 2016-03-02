@@ -9,9 +9,9 @@ Game interface. Used to obtain general game information.
   
 Retrieves the item definitions in this game.  
 Return game items.  
-
-***
-
+  
+`-------------------------------------------------`
+  
 ###**.blocks**  
 > return `List<IBlockDefinition>`
   
