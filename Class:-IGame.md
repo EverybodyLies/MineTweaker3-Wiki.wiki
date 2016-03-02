@@ -41,7 +41,7 @@ Retrieves the biomes in this game.
 
 ## Methods
 
-####.setLocalization(String key, String value);
+####.setLocalization(String key, String value)
 > `void`  
 > @param *key* localization key  
 > @param *value* localization value
@@ -49,7 +49,7 @@ Retrieves the biomes in this game.
 Sets a localization value.  
 
 
-####.setLocalization(String lang, String key, String value);
+####.setLocalization(String lang, String key, String value)
 > `void`  
 > @param **lang** language  
 > @param **key** localization key  
@@ -58,7 +58,7 @@ Sets a localization value.
 Sets a localization value.  
   
 
-####.localize(String key);
+####.localize(String key)
 > `String`  
 > @param **key** localization key  
 > @return localized value
@@ -66,10 +66,10 @@ Sets a localization value.
 Gets a localized string.  
 
 
-####.localize(String key, String lang);
+####.localize(String key, String lang)
 > `String`  
-> @param key *localization key*  
-> @param lang *language*  
+> @param **key** localization key  
+> @param **lang** language  
 > @return localized value 
   
 Gets a localized string.  
