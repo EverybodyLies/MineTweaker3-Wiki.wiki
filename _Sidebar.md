@@ -15,7 +15,7 @@
 - Vanilla Loot
 
 ###### Documentation
-+ [[Formatting|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Formatting]]
++ [[ZenScript|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Formatting]]
   - Standart types
   - Standart functions
   - [[Loops|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Loops]]
