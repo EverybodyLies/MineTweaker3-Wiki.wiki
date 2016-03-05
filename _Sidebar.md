@@ -17,7 +17,8 @@
   - Entities
   - Biomes
 + Events (?)
-+ Text Formatting
++ Tooltips
+  - Formatting
 + Names and Localization
 + Vanilla Loot
 
