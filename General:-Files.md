@@ -16,5 +16,5 @@
 флаги в теме: http://minetweaker3.powerofbytes.com/forum/viewtopic.php?f=8&t=532
 
 #### лог
-/minecraft/minetweaker.log  
+/mc/minetweaker.log (висит pull-request, изменяющий на mc/logs/minetweaker.log)  
 дебаг?
