@@ -29,14 +29,10 @@ Removes shaped recipes.
 > @param *wildcard* if the recipe may contain other ingredients too, besides the ones specified  
 > @return number of removed recipes  
   
-Removes shaped recipes.  
+Removes shapeless recipes.  
   
   
-Удаление рецептов:  
-`recipes.remove(IIngredient output);` return `int`  
-`recipes.removeShaped(IIngredient output, @Optional IIngredient[][] ingredients);` return `int`  
-`recipes.removeShapeless(IIngredient output, @Optional IIngredient[] ingredients, @Optional boolean wildcard);` return `int`  
-  
+
 Добавление рецептов:  
 `recipes.addShaped(IItemStack output, IIngredient[][] ingredients, @Optional IRecipeFunction function);`  
 `recipes.addShapedMirrored(IItemStack output, IIngredient[][] ingredients, @Optional IRecipeFunction function);`  
