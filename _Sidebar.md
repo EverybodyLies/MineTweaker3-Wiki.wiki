@@ -15,7 +15,6 @@
   - Items
   - Liquids
   - Entities
-###### Mods support
   - Biomes
 + Events (?)
 + Text Formatting
@@ -39,3 +38,5 @@
   - [[IIngredient|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Class: IIngredient]]
   - [[Basic Types|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/BasicTypes]]
   - [[Свалочка|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/AdditionalTypes]]
+
+###### Mods support
