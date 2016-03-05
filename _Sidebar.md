@@ -51,3 +51,7 @@
 - Not Enough Items
 - Tinkers' Steelworks
 - Witching Gadgets
++ ModTweaker
+  - a
+  - b
+  - c
