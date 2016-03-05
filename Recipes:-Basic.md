@@ -17,7 +17,7 @@ Bla-bla:
 
 Bla-bla:
 
-    recipes.removeShaped(<minecraft:stick>, [[<*>], [<*>] ]);
+    recipes.removeShaped(<minecraft:stick>, [[<*>], [<*> ]]);
 
 
 #### Добавление рецептов
