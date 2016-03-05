@@ -1,8 +1,4 @@
-    recipes.addShaped(<minecraft:iron_leggings>, [
-        [<minecraft:iron_ingot>, <minecraft:iron_ingot>, <minecraft:iron_ingot>],
-        [<minecraft:iron_ingot>, null, <minecraft:iron_ingot>],
-        [<minecraft:iron_ingot>, null, <minecraft:iron_ingot>]
-    ]);
+Бла-бла. Таки рецепты, таки можно работать, таки вот:
 
 #### Удаление рецептов
 
@@ -24,3 +20,9 @@ Bla-bla:
 
 
 #### Добавление рецептов
+
+    recipes.addShaped(<minecraft:iron_leggings>, [
+        [<minecraft:iron_ingot>, <minecraft:iron_ingot>, <minecraft:iron_ingot>],
+        [<minecraft:iron_ingot>, null, <minecraft:iron_ingot>],
+        [<minecraft:iron_ingot>, null, <minecraft:iron_ingot>]
+    ]);
