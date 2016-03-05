@@ -1,8 +1,8 @@
 #### Папка скриптов + видимость скриптов в корневой директории
 видны только в корневой директории?  
 (ответ - нет, см. https://github.com/stanhebben/MineTweaker3/issues/311)  
-minecraft/scripts/\*/scripts  
-world/scripts/\*/scripts  
+`minecraft/scripts/*/scripts`  
+`world/scripts/*/scripts`  
 
 
 #### порядок загрузки скриптов
