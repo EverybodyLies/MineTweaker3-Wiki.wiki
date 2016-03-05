@@ -1,5 +1,27 @@
-`minetweaker.recipes.IRecipeManager`
+`minetweaker.recipes.IRecipeManager`  
+  
+The IRecipeManager instance is available throug the recipes global variable.  
+The RecipeManager adds and removes crafting recipes.  
+  
+## Methods
 
+####.remove(IIngredient output)
+> `as int`  
+> @param *output* recipe output pattern  
+> @return number of removed recipes  
+  
+Removes all crafting recipes crafting the specified item.  
+  
+
+####.removeShaped(IIngredient output, @Optional IIngredient[][] ingredients)
+> `as int`  
+> @param *output* recipe output  
+> @param *ingredients* recipe ingredients  
+> @return number of removed recipes  
+  
+Removes all crafting recipes crafting the specified item.  
+  
+  
 Удаление рецептов:  
 `recipes.remove(IIngredient output);` return `int`  
 `recipes.removeShaped(IIngredient output, @Optional IIngredient[][] ingredients);` return `int`  
