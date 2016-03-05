@@ -1,3 +1,5 @@
 Read zenscript documentation first.  
 
-Items and subitems. id mask.
+- variables
+- comments
+- items and subitems. id mask.
