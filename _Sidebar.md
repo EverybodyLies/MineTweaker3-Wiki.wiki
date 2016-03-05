@@ -16,6 +16,9 @@
   - Liquids
   - Entities
   - Biomes
++ Player
+  - Client
+  - Server
 + Events (?)
 + Tooltips
   - Formatting
