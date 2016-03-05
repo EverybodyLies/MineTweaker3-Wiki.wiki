@@ -5,8 +5,8 @@ Game interface. Used to obtain general game information.
 ## Properties
 
 ####.items
-> `return List<IItemDefinition>`  
 > @return game items
+> `List<IItemDefinition>`  
   
 Retrieves the item definitions in this game.  
 
