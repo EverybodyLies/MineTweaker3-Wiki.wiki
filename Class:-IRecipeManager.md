@@ -19,7 +19,17 @@ Removes all crafting recipes crafting the specified item.
 > @param *ingredients* recipe ingredients  
 > @return number of removed recipes  
   
-Removes all crafting recipes crafting the specified item.  
+Removes shaped recipes.  
+  
+
+####.removeShapeless(IIngredient output, @Optional IIngredient[] ingredients, @Optional boolean wildcard)
+> `as int`  
+> @param *output* recipe output  
+> @param *ingredients* recipe ingredients  
+> @param *wildcard* if the recipe may contain other ingredients too, besides the ones specified  
+> @return number of removed recipes  
+  
+Removes shaped recipes.  
   
   
 Удаление рецептов:  
