@@ -5,34 +5,35 @@ Game interface. Used to obtain general game information.
 ## Properties
 
 ####.items
-> @return `List<IItemDefinition>` game items  
+> `as List<IItemDefinition>`  
+> @return game items  
   
 Retrieves the item definitions in this game.  
 
 
 ####.blocks
-> `List<IBlockDefinition>`  
+> `as List<IBlockDefinition>`  
 > @return block definitions
   
 Retrieves the blocks definitions in this game.  
 
 
 ####.liquids
-> `List<ILiquidDefinition>`  
+> `as List<ILiquidDefinition>`  
 > @return game liquids
   
 Retrieves the liquids in this game.  
 
 
 ####.entities
-> `List<IEntityDefinition>`  
+> `as List<IEntityDefinition>`  
 > @return game entities
   
 Retrieves the entities in this game.  
 
 
 ####.biomes
-> `List<IBiome>`  
+> `as List<IBiome>`  
 > @return game biomes
   
 Retrieves the biomes in this game.  
@@ -58,7 +59,7 @@ Sets a localization value.
   
 
 ####.localize(String key)
-> `String`  
+> `as String`  
 > @param *key* localization key  
 > @return localized value
   
@@ -66,7 +67,7 @@ Gets a localized string.
 
 
 ####.localize(String key, String lang)
-> `String`  
+> `as String`  
 > @param *key* localization key  
 > @param *lang* language  
 > @return localized value 
