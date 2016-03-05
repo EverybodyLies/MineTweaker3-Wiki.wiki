@@ -17,7 +17,8 @@ Bla-bla:
 
 Bla-bla:
 
-    recipes.removeShaped(<minecraft:stick>, [[<*>], [<*> ]]);
+    recipes.removeShaped(<minecraft:stick>, [ [<*>], [<*>] ]);
+    recipes.removeShapeless(<minecraft:wool:*>, [<minecraft:wool>]); // removes all wool coloring recipes
 
 
 #### Добавление рецептов
