@@ -3,7 +3,6 @@
   - [[Files|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/General: Files]]
   - [[Commands|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/General: Commands]]
 + [[Syntax|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Syntax]]
-  - Items and Subitems
 + [[Recipes|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes]]
   - [[Basic|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes: Basic]]
   - [[Ore Dictionary|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes: Ore Dictionary]]
