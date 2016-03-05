@@ -1,5 +1,8 @@
 см. `minetweaker/MineTweakerImplementationAPI.java`  
   
+Два префикса команд.  
+TODO: Выдрать описания команд и привести в божеский вид.  
+  
 /minetweaker reload  
 /minetweaker names  
 /minetweaker liquids  
