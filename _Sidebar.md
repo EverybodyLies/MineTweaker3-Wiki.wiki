@@ -24,7 +24,8 @@
 
 ###### Documentation
 + [[ZenScript|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Formatting]]
-  - [[Operators|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Operators]]
+  - [[Variables|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/ZenScript: Variables]]
+  - [[Operators|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/ZenScript: Operators]]
   - ~Standart types
   - ~Included functions
   - Conditions (if)
