@@ -7,7 +7,7 @@ Wiki for MineTweaker3-1.7.10-3.0.10B
   
 --
 
-#### Supported Mods
+#### Supported Mods (с переадресацией в соотв. блок навигации)
 - BetterStorage
 - Blood Magic
 - BuildCraft
