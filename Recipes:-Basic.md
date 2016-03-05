@@ -18,6 +18,7 @@ Bla-bla:
 Bla-bla:
 
     recipes.removeShaped(<minecraft:stick>, [[<*>], [<*>]]);
+    Warning! some letters are gone! <*>
 
 
 #### Добавление рецептов
