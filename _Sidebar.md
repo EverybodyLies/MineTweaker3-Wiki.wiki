@@ -40,3 +40,14 @@
   - [[Свалочка|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/AdditionalTypes]]
 
 ###### Mod Support
+- BetterStorage
+- Blood Magic
+- BuildCraft
+- GregTech
+- IndustrialCraft2
+- Immersive Engineering
+- Magneticraft
+- MineFactory Reloaded
+- Not Enough Items
+- Tinkers' Steelworks
+- Witching Gadgets
