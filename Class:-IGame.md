@@ -73,8 +73,19 @@ Gets a localized string.
 > @return localized value 
   
 Gets a localized string.  
-
-___
-
-`game.lock();`  
-`game.isLocked();` return `boolean`  
+  
+--
+  
+####.lock()
+> `void`  
+  
+Lock the game and disable reload. Recommended for distributed versions.  
+Once locked, reload cannot be unlocked - a game restart is required to alter the scripts.  
+  
+  
+####.isLocked()
+> `as boolean`  
+> @return lock state 
+  
+Returns the lock state. True if locked.  
+  
