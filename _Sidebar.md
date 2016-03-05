@@ -6,8 +6,10 @@
 + [[Recipes|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes]]
   - [[Basic|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes: Basic]]
   - [[Ore Dictionary|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes: Ore Dictionary]]
-  - [[Item Conditions|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes: Item Conditions]]
   - [[Recipe Functions|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes: Functions]]
+  + [[Conditions|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes: Conditions]]
+    - Item states
+    - IF condition
   - [[Working with NBT|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes: Working with NBT]]
   - Mods-dependent recipes
 + [[Furnace (Smelting)|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Smelting]]
