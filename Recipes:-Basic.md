@@ -17,8 +17,7 @@ Bla-bla:
 
 Bla-bla:
 
-    recipes.removeShaped(<minecraft:stick>, [ [<*>], [<*>] ]);
-    recipes.addShaped(IItemStack output, IIngredient[][] ingredients);
+    recipes.removeShaped(<minecraft:stick>, [[<*>], [<*>] ]);
 
 
 #### Добавление рецептов
