@@ -39,4 +39,4 @@
   - [[Basic Types|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/BasicTypes]]
   - [[Свалочка|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/AdditionalTypes]]
 
-###### Mods support
+###### Mod Support
