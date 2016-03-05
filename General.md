@@ -20,7 +20,7 @@ Wiki for MineTweaker3-1.7.10-3.0.10B
 - Tinkers' Steelworks
 - Witching Gadgets
   
-#### Аддоны
+#### Аддоны (туда же)
 ModTweaker  
 ContentTweaker  
 BiomesTweaker  
