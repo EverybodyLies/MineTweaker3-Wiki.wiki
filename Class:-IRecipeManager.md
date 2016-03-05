@@ -32,119 +32,54 @@ Removes shaped recipes.
 Removes shapeless recipes.  
   
   
-
-Добавление рецептов:  
-`recipes.addShaped(IItemStack output, IIngredient[][] ingredients, @Optional IRecipeFunction function);`  
-`recipes.addShapedMirrored(IItemStack output, IIngredient[][] ingredients, @Optional IRecipeFunction function);`  
-`recipes.addShapeless(IItemStack output, IIngredient[] ingredients, @Optional IRecipeFunction function);`  
+####.addShaped(IItemStack output, IIngredient[][] ingredients, @Optional IRecipeFunction function)
+> `void`  
+> @param *output* recipe output  
+> @param *ingredients* recipe ingredients  
+> @param *function* recipe function (optional)  
   
-Получение рецептов:  
-`recipes.all` return `List<ICraftingRecipe>`  
-`recipes.getRecipesFor(IIngredient ingredient);` return `List<ICraftingRecipe>`  
-
-Возможен крафт с использованием ингредиентов:  
-`recipes.craft();` return `IItemStack`  
+Adds a shaped recipe.  
   
 
+####.addShapedMirrored(IItemStack output, IIngredient[][] ingredients, @Optional IRecipeFunction function)
+> `void`  
+> @param *output* recipe output  
+> @param *ingredients* recipe ingredients  
+> @param *function* recipe function (optional)  
+  
+Adds a mirrored shaped recipe.  
+  
+  
+####.addShapeless(IItemStack output, IIngredient[][] ingredients, @Optional IRecipeFunction function)
+> `void`  
+> @param *output* recipe output  
+> @param *ingredients* recipe ingredients  
+> @param *function* recipe function (optional)  
+  
+Adds a shapeless recipe.  
+  
 
-	/**
-	 * Returns all crafting recipes.
-	 * 
-	 * @return all crafting recipes
-	 */
-	@ZenGetter("all")
-	public List<ICraftingRecipe> getAll();
+####.craft(IItemStack[][] contents)
+> `as IItemStack`  
+> @param *contents* crafting inventory contents  
+> @return crafting result, or null  
+  
+Performs a crafting with the specified ingredients. Returns null if no crafting recipe exists.  
+  
+  
+####.getRecipesFor(IIngredient ingredient)
+> `as List<ICraftingRecipe>`  
+> @param *ingredient* ingredient to find  
+> @return crafting recipes for the given item(s)  
+  
+Returns all crafting recipes resulting in the given ingredient.  
+  
 
-	/**
-	 * Returns all crafting recipes resulting in the given ingredient.
-	 * 
-	 * @param ingredient ingredient to find
-	 * @return crafting recipes for the given item(s)
-	 */
-	@ZenMethod
-	public List<ICraftingRecipe> getRecipesFor(IIngredient ingredient);
-
-	/**
-	 * Removes all crafting recipes crafting the specified item.
-	 * 
-	 * @param output recipe output pattern
-	 * @return number of removed recipes
-	 */
-	@ZenMethod
-	public int remove(IIngredient output);
-
-	/**
-	 * Adds a shaped recipe.
-	 * 
-	 * @param output recipe output
-	 * @param ingredients recipe ingredients
-	 * @param function recipe function (optional)
-	 */
-	@ZenMethod
-	public void addShaped(
-			IItemStack output,
-			IIngredient[][] ingredients,
-			@Optional IRecipeFunction function);
-
-	/**
-	 * Adds a mirrored shaped recipe.
-	 * 
-	 * @param output recipe output
-	 * @param ingredients recipe ingredients
-	 * @param function recipe function (optional)
-	 */
-	@ZenMethod
-	public void addShapedMirrored(
-			IItemStack output,
-			IIngredient[][] ingredients,
-			@Optional IRecipeFunction function);
-
-	/**
-	 * Adds a shapeless recipe.
-	 * 
-	 * @param output recipe output
-	 * @param ingredients recipe ingredients
-	 * @param function recipe function (optional)
-	 */
-	@ZenMethod
-	public void addShapeless(
-			IItemStack output,
-			IIngredient[] ingredients,
-			@Optional IRecipeFunction function);
-
-	/**
-	 * Removes shaped recipes.
-	 * 
-	 * @param output recipe output
-	 * @param ingredients recipe ingredients
-	 * @return number of removed recipes
-	 */
-	@ZenMethod
-	public int removeShaped(
-			IIngredient output,
-			@Optional IIngredient[][] ingredients);
-
-	/**
-	 * Removes shapeless recipes.
-	 * 
-	 * @param output recipe output
-	 * @param ingredients recipe ingredients
-	 * @param wildcard if the recipe may contain other ingredients too, besides
-	 *        the ones specified
-	 * @return number of removed recipes
-	 */
-	@ZenMethod
-	public int removeShapeless(
-			IIngredient output,
-			@Optional IIngredient[] ingredients,
-			@Optional boolean wildcard);
-
-	/**
-	 * Performs a crafting with the specified ingredients. Returns null if no
-	 * crafting recipe exists.
-	 * 
-	 * @param contents crafting inventory contents
-	 * @return crafting result, or null
-	 */
-	@ZenMethod
-	public IItemStack craft(IItemStack[][] contents);
+## Properties  
+  
+####.all
+> `as List<ICraftingRecipe>`  
+> @return all crafting recipes  
+  
+Returns all crafting recipes.  
+  
