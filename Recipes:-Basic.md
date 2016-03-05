@@ -6,3 +6,7 @@
         [<minecraft:iron_ingot>, null, <minecraft:iron_ingot>],
         [<minecraft:iron_ingot>, null, <minecraft:iron_ingot>]
     ]);
+
+##### Удаление рецептов
+
+##### Добавление рецептов
