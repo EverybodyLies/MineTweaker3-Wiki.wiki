@@ -6,8 +6,8 @@
 + [[Recipes|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes]]
   - [[Basic|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes: Basic]]
   - [[Ore Dictionary|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes: Ore Dictionary]]
-  - [[Ore Dictionary|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes: Ore Dictionary]]
-  + [[Loops and Arrays|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes: Loops and Arrays]]
+  - [[Loops and Arrays|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes: Loops and Arrays]]
+  + [[Conditions|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes: Conditions]]
     - Item states
     - IF condition
   - [[Recipe Functions|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Recipes: Functions]]
