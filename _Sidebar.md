@@ -1,6 +1,6 @@
 ###### Articles
 - [[Home|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki]]
-+ [[General|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/General]]
++ [[MineTweaker|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/General]]
   - [[Files|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/General: Files]]
   - [[Commands|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/General: Commands]]
 + [[Syntax|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/Syntax]]
