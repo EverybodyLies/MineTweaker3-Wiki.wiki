@@ -1,4 +1,4 @@
-[[#####Home|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/a]]
+#####[[Home|https://github.com/EverybodyLies/MineTweaker3-Wiki-Russian/wiki/a]]
   
 --
 
